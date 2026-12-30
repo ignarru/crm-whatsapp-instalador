@@ -90,8 +90,8 @@ ssh usuario@la-ip-de-tu-servidor
 curl -fsSL https://get.docker.com | sh
 sudo usermod -aG docker $USER
 
-# Node 20 y git
-curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+# Node 22 y git
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt-get install -y nodejs git
 ```
 
@@ -100,7 +100,7 @@ sudo apt-get install -y nodejs git
 > más común de este paso.
 >
 > No uses `apt install nodejs` a secas: en varias versiones de Ubuntu instala
-> un Node viejísimo. La línea de NodeSource de arriba te da el 20.
+> un Node viejísimo. La línea de NodeSource de arriba te da el 22.
 
 **4. Instalá el CRM:**
 

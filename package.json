@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Instalador guiado del CRM de WhatsApp (wacrm) — de 41 pasos manuales a 4 credenciales y un comando.",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "instalar": "node scripts/instalar.mjs",

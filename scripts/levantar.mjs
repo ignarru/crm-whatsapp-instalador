@@ -42,6 +42,16 @@ if (modo === "docker") {
   titulo("Node");
   if (!hayDocker) info("No encontré Docker — uso Node directo, que para probar alcanza.");
 
+  // Con Docker el Node va adentro de la imagen; acá es el de la máquina, y el
+  // CRM pide 22.12 o más. Mejor decirlo antes de instalar que verlo fallar.
+  const [mayor, menor] = process.versions.node.split(".").map(Number);
+  if (mayor < 22 || (mayor === 22 && menor < 12)) {
+    morir(
+      `El CRM necesita Node 22.12 o más nuevo y tenés v${process.versions.node}.`,
+      "Bajá la versión LTS de https://nodejs.org, instalala, cerrá esta ventana y abrí una nueva.",
+    );
+  }
+
   if (!existsSync(resolve(CRM_DIR, "node_modules"))) {
     info("npm install (esto tarda un par de minutos la primera vez)…");
     correr("npm", ["install"], CRM_DIR);

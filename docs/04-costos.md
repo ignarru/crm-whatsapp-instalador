@@ -4,7 +4,8 @@ Leé esto **antes** de prometerle a nadie —a un cliente o a vos mismo— que e
 es gratis.
 
 El software es gratis y es tuyo. Eso es verdad y no es poco. Pero hay tres
-costos que los tutoriales no mencionan, y uno de ellos arranca en semanas.
+costos que los tutoriales no mencionan, y uno de ellos es nuevo: arrancó en
+octubre de 2026.
 
 ---
 
@@ -12,23 +13,37 @@ costos que los tutoriales no mencionan, y uno de ellos arranca en semanas.
 
 Este es el grande.
 
-**Cómo era hasta ahora:** si un cliente te escribía, se abría una ventana de 24
+**Cómo era antes:** si un cliente te escribía, se abría una ventana de 24
 horas y todo lo que le respondieras adentro de esa ventana era **gratis**. Solo
 pagabas las plantillas que iniciabas vos.
 
-**Cómo pasa a ser:** desde el **1/10/2026** los mensajes de servicio —las
+**Cómo es ahora:** desde el **1/10/2026** los mensajes de servicio —las
 respuestas dentro de esa ventana de 24 horas— **se cobran por mensaje**, a la
-tarifa *utility* de tu país. Sin cuota gratuita mensual y sin descuentos por
-volumen.
+tarifa *utility* de tu país, sin descuentos por volumen.
 
-Cita textual de Meta:
+**Pero hay una cuota gratis:** cada número tiene **1.000 mensajes de servicio sin
+cargo por mes**. Se paga recién desde el mensaje 1.001, y lo que no usás no se
+acumula para el mes siguiente. Cita textual de Meta:
 
-> *"Effective October 1, 2026, Meta will charge for service messages, which have
-> not been charged since November 2024."*
+> *"Each business phone number has one free tier of 1,000 delivered service
+> messages per month."*
+>
+> — [Precios de la plataforma de WhatsApp](https://developers.facebook.com/docs/whatsapp/pricing)
 
-**Qué significa en plata.** Un negocio que recibe 70–80 mensajes por día pasa de
-pagar **cero** a pagar del orden de **USD 80–130 por mes**. Es plata que le
-llega a la tarjeta del dueño del número, no a la tuya.
+⚠️ **Cargá una tarjeta en Meta aunque pienses quedarte dentro de los 1.000.** Sin
+medio de pago, cuando se termina la cuota Meta deja de entregar tus respuestas.
+
+**Qué significa en plata.** Se cuentan las respuestas que **mandás vos**, no los
+mensajes que recibís. Con la tarifa de Argentina de la tabla de abajo:
+
+| Respuestas por día | Al mes | Gratis | Se pagan | Costo por mes |
+|---|---|---|---|---|
+| 30 | 900 | 900 | 0 | **USD 0** |
+| 50 | 1.500 | 1.000 | 500 | **USD 13** |
+| 200 | 6.000 | 1.000 | 5.000 | **USD 130** |
+
+Es plata que le llega a la tarjeta del dueño del número, no a la tuya. Y se cobra
+**por mensaje**: contestar en uno en vez de en tres baja la cuenta a un tercio.
 
 **Tarifas de referencia para Argentina** *(último dato confirmado en julio de
 2026 — el rate card oficial es interactivo y cambia: verificalo en tu propio
@@ -40,12 +55,12 @@ Business Manager antes de poner un número en una propuesta o en un video)*:
 | Utility | USD 0,0260 |
 | Authentication | USD 0,0260 |
 
-**Qué sigue siendo gratis:** la ventana de 72 horas después de que alguien hace
-clic en un anuncio *click-to-WhatsApp*.
+**Qué sigue siendo gratis:** la ventana que se abre cuando alguien te escribe
+desde un anuncio *click-to-WhatsApp*, que puede durar hasta 7 días.
 
 > **Si vendés esto como servicio:** metelo en el presupuesto desde la primera
-> conversación. Que el cliente se entere en octubre de que su WhatsApp ahora le
-> cuesta plata es la peor forma de arrancar una relación.
+> conversación. Que el cliente se entere por el resumen de la tarjeta de que su
+> WhatsApp ahora le cuesta plata es la peor forma de arrancar una relación.
 
 ---
 
@@ -94,9 +109,9 @@ Para un negocio chico, arrancando hoy:
 
 - **Software:** 0. Es tuyo y es MIT.
 - **Infra:** 0 a 15 USD/mes según dónde lo pongas.
-- **WhatsApp:** hoy casi 0 si solo respondés. **Desde el 1/10/2026, del orden de
-  30 a 130 USD/mes** según cuántos mensajes muevas.
+- **WhatsApp:** 0 si mandás hasta 1.000 respuestas por mes. De ahí para arriba,
+  del orden de **13 USD/mes con 50 respuestas por día** y **130 USD/mes con 200**.
 
 Comparado con las plataformas que cobran por asiento y por mes, sigue siendo
-mucho más barato — y la base de datos es tuya. Pero no es cero, y decirlo de
-entrada te ahorra un problema en octubre.
+mucho más barato — y la base de datos es tuya. Pero no siempre es cero, y decirlo
+de entrada te ahorra un problema después.

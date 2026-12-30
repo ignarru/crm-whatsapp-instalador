@@ -66,7 +66,7 @@ crm/                  clon del upstream (gitignoreado, no versionado acá)
 credenciales.env      secretos del usuario (gitignoreado)
 ```
 
-**Cero dependencias npm.** Todo sale de Node 20+: `fetch`, `crypto`,
+**Cero dependencias npm.** Todo sale de Node (el CRM pide 22.12+): `fetch`, `crypto`,
 `readline`. Es a propósito — un `npm install` que falla en la máquina de alguien
 que no programa es una instalación perdida.
 

@@ -53,7 +53,7 @@ Mucha gente que llega acá no programa y puede no tener nada instalado. Chequeal
 vos en silencio, sin hacerle una lista de requisitos:
 
 ```bash
-node --version    # necesita 20 o más
+node --version    # necesita 22.12 o más (lo pide el CRM)
 git --version
 ```
 

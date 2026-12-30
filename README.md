@@ -76,7 +76,8 @@ Además arregla de entrada dos cosas que el tutorial deja rotas:
   diagnóstico te avisa antes.
 
 Y te dice **lo que realmente cuesta** → [`docs/04-costos.md`](docs/04-costos.md).
-Spoiler: el 1 de octubre de 2026 Meta empieza a cobrar las respuestas.
+Spoiler: desde el 1 de octubre de 2026 Meta cobra las respuestas, después de las
+primeras 1.000 de cada mes.
 
 ---
 
@@ -85,7 +86,7 @@ Spoiler: el 1 de octubre de 2026 Meta empieza a cobrar las respuestas.
 Hay dos caminos y **los dos llegan al mismo lugar**. Elegí por comodidad, no
 por nivel técnico.
 
-Los dos necesitan [Node.js](https://nodejs.org) versión 20 o más y
+Los dos necesitan [Node.js](https://nodejs.org) versión 22.12 o más y
 [git](https://git-scm.com). Se instalan con siguiente, siguiente, siguiente.
 
 > Después de instalarlos, **cerrá la terminal y abrí una nueva**. Si no, el
@@ -235,11 +236,11 @@ a mano.
 
 ## Dos advertencias honestas
 
-**"Es gratis" tiene fecha de vencimiento.** El software sí es gratis y es tuyo.
-Pero desde el **1/10/2026** Meta cobra los mensajes de servicio: las respuestas
-dentro de la ventana de 24 horas dejan de ser gratis. Un negocio con 70-80
-mensajes por día pasa a pagar del orden de USD 80-130 por mes. Está todo con
-números en [`docs/04-costos.md`](docs/04-costos.md).
+**"Es gratis" tiene un tope.** El software sí es gratis y es tuyo. Pero desde el
+**1/10/2026** Meta cobra los mensajes de servicio, que son tus respuestas dentro
+de la ventana de 24 horas. Las primeras 1.000 de cada mes son gratis por número;
+después, en Argentina, son unos USD 13 por mes con 50 respuestas por día y USD
+130 con 200. Está todo con números en [`docs/04-costos.md`](docs/04-costos.md).
 
 **"Con la API oficial no te banean" es falso.** Te salva del baneo *por usar API
 no oficial*. Por categoría de producto prohibida, calidad baja o escribir sin
